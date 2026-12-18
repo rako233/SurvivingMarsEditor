@@ -126,3 +126,7 @@ format is documented in [`NOTES.md`](NOTES.md).
 Unofficial fan tool, not affiliated with or endorsed by Haemimont Games or Paradox
 Interactive. Surviving Mars is a trademark of its respective owners. Use at your own
 risk and keep backups of saves you care about.
+
+## License
+
+[MIT](LICENSE)
