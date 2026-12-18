@@ -1,4 +1,4 @@
-# SurvingMarsEditor
+# SurvivingMarsEditor
 
 A terminal save game editor for **Surviving Mars** on Linux, written in Rust.
 
@@ -29,8 +29,8 @@ interactive terminal UI or from the command line.
 Needs a recent Rust toolchain (edition 2024, e.g. via [rustup](https://rustup.rs)).
 
 ```sh
-git clone https://github.com/rako233/SurvingMarsEditor.git
-cd SurvingMarsEditor
+git clone https://github.com/rako233/SurvivingMarsEditor.git
+cd SurvivingMarsEditor
 cargo build --release
 ./target/release/smeditor
 ```
